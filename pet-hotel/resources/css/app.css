@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.tarjeta-servicio {
+    background-color: rgba(255, 240, 228, 0.8); /* tono suave sobre fondo melocotón */
+    backdrop-filter: blur(4px);
+    padding: 1rem;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+.tarjeta-servicio:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
