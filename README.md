@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-ivan-ms.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio_Web-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ivan-morell-salmeron-b76073245/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:imsmorsell2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
@@ -105,6 +111,10 @@ Pequeño proyecto en Unity 2D para familiarizarme con el motor (tilemaps, animac
 
 ## 👤 Autor
 
-**Iván Morell** · 📬 [imsmorsell2002@gmail.com](mailto:imsmorsell2002@gmail.com)
+**Iván Morell**
+
+🌐 **Portfolio web:** [portfolio-ivan-ms.vercel.app](https://portfolio-ivan-ms.vercel.app/)
+💼 **LinkedIn:** [ivan-morell-salmeron](https://www.linkedin.com/in/ivan-morell-salmeron-b76073245/)
+📬 **Email:** [imsmorsell2002@gmail.com](mailto:imsmorsell2002@gmail.com)
 
 > ¿Tienes feedback o ideas para colaborar? Estoy abierto a escucharlas.
