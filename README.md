@@ -1,32 +1,31 @@
 <h1 align="center">🚀 Portfolio · Iván Morell</h1>
 
 <p align="center">
-  <em>De datos a videojuegos, pasando por web y visión por computador.</em><br/>
+  <em>Datos, análisis y desarrollo web — con algún experimento creativo por el camino.</em><br/>
   Un recorrido por los proyectos que he construido para aprender, experimentar y crear cosas que funcionan.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
 </p>
 
 ---
 
 ## 🎯 ¿Qué encontrarás aquí?
 
-Cinco proyectos, cinco mundos distintos. Cada carpeta es independiente, con su propio código y su propio README.
+Cinco proyectos repartidos entre **análisis de datos**, **desarrollo web** y un par de **experimentos personales**. Cada carpeta es independiente, con su propio código y README.
 
 | # | Proyecto | Tipo | Stack principal |
 |---|----------|------|-----------------|
 | 1 | [Proyecto-Final-COVID](#1-proyecto-final-covid-) | 📊 Data Analysis | Python · pandas |
 | 2 | [analisis_ventas_bmw](#2-analisis_ventas_bmw-) | 📈 Business Intelligence | Excel · Dashboards |
-| 3 | [Clio-s-Adventure](#3-clio-s-adventure-) | 🎮 Game Dev | Unity · C# |
-| 4 | [pet-hotel](#4-pet-hotel-) | 🌐 Full-Stack Web | Laravel · Filament · Stripe |
-| 5 | [CVProjects](#5-cvprojects-) | 👁️ Computer Vision | OpenCV · Pygame |
+| 3 | [pet-hotel](#3-pet-hotel-) | 🌐 Full-Stack Web | Laravel · Filament · Stripe |
+| 4 | [CVProjects](#4-cvprojects) | 👁️ Computer Vision | OpenCV · Pygame |
+| 5 | [Clio-s-Adventure](#5-clio-s-adventure) | 🎨 Side project | Unity · C# |
 
 ---
 
@@ -64,23 +63,7 @@ Cinco proyectos, cinco mundos distintos. Cada carpeta es independiente, con su p
 
 ---
 
-## 3. Clio-s-Adventure 🎮
-
-> **Un videojuego 2D hecho en Unity — tilemaps, animaciones, scripts y mucha pixel art.**
-
-🔹 **Qué hace** — Proyecto de videojuego 2D con la estructura completa de Unity: escenas, tilemaps, animaciones, prefabs, materiales y scripts en C#.
-
-🔹 **Estructura** — `Assets/` · `Scenes/` · `Scripts/` · `Animations/` · `Tilemap/` · `TextMesh Pro/`
-
-🔹 **Documentación** — 📄 [Documento del proyecto en Google Docs](https://docs.google.com/document/d/1YSecjRd32wECotv6J3cDkHYP7xw0ykhapuVqvlAo4vM/edit?usp=sharing)
-
-🔹 **Stack** — Unity · C# · TextMesh Pro
-
-📂 [`Clio-s-Adventure/`](./Clio-s-Adventure)
-
----
-
-## 4. pet-hotel 🐶
+## 3. pet-hotel 🐶
 
 > **Aplicación web real, en producción, para un hotel canino: reservas, e-commerce y panel admin.**
 
@@ -100,32 +83,23 @@ Cinco proyectos, cinco mundos distintos. Cada carpeta es independiente, con su p
 
 ---
 
-## 5. CVProjects 👁️
+## 🧪 Otros experimentos
 
-> **Jugar a los clásicos… sin tocar el teclado. La cámara es el mando.**
+Pequeños proyectos personales para explorar tecnologías que me llaman la atención.
 
-🔹 **Qué hace** — Colección de mini-juegos donde la webcam detecta tu mano o tus dedos para reemplazar el control tradicional.
+### 4. CVProjects
+Mini-juegos clásicos (Pong y Snake) controlados con la **webcam** en lugar del teclado, usando detección de mano/dedos con OpenCV.
+**Stack:** Python · OpenCV · Pygame · NumPy — 📂 [`CVProjects/`](./CVProjects)
 
-| Juego | Control |
-|-------|---------|
-| 🏓 **Pong** | Mueves la pala con la posición de la mano |
-| 🐍 **Snake** | Diriges la serpiente con gestos del dedo |
-
-🔹 **Stack** — Python 3 · OpenCV · Pygame · NumPy
-
-🔹 **Ejecución rápida**
-```bash
-pip install opencv-python numpy pygame
-python Pong/main.py        # o python SnakeGame/main.py
-```
-
-📂 [`CVProjects/`](./CVProjects)
+### 5. Clio-s-Adventure
+Pequeño proyecto en Unity 2D para familiarizarme con el motor (tilemaps, animaciones, scripts en C#).
+📄 [Documentación](https://docs.google.com/document/d/1YSecjRd32wECotv6J3cDkHYP7xw0ykhapuVqvlAo4vM/edit?usp=sharing) — 📂 [`Clio-s-Adventure/`](./Clio-s-Adventure)
 
 ---
 
 ## 🧰 Stack global del portfolio
 
-`Python` · `pandas` · `OpenCV` · `Pygame` · `PHP` · `Laravel` · `Filament` · `Livewire` · `Excel` · `Unity` · `C#` · `Docker` · `Tailwind`
+`Python` · `pandas` · `OpenCV` · `PHP` · `Laravel` · `Filament` · `Livewire` · `Excel` · `Docker` · `Tailwind` · `Unity` · `C#`
 
 ---
 
